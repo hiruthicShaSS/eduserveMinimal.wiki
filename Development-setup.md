@@ -1,7 +1,7 @@
 # Suggested development setup
 
 ## VS Code
-- Look
+- Look & Feel
   - Fonts: [Source Code Pro](https://fonts.google.com/specimen/Source+Code+Pro)
   - Themes:  
     - [One Dark Pro](https://marketplace.visualstudio.com/items?itemName=zhuangtongfa.Material-theme)
